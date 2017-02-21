@@ -1,1 +1,0 @@
-The project was done in 2.7 for FreeNAS 9.10. When (or if!) we move it to Python 3, you can certainly expect iocage to make the jump!
