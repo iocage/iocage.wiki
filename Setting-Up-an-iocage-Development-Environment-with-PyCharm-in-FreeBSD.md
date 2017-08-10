@@ -446,8 +446,10 @@ Now we can configure PyCharm to use this script.
 - Choose "More..."
 - Click the green plus icon to add a new interpreter (Add Local)
 - Select your new python-sudo.sh script as the interpreter
+- Click the green edit pencil, so you can edit this new interpreter
+- Give it a sensible name, for example: *Python 3.6.1 virtualenv at ~/iocage-env (as root)*
 
-The result is that you now have three Python interpreters to choose from. The base interpreter at /usr/local, the initial venv which runs your programs as a standard user (probably at ~/iocage-env), and the last one (I've seen it appear as ~/iocage-env ~1 and as /usr/home/username/iocage-env) which runs your programs as root using the `python-sudo.sh` script.
+The result is that you now have three Python interpreters to choose from. The base interpreter at /usr/local, the initial venv which runs your programs as a standard user (probably at ~/iocage-env), and the last venv, that you renamed to ~/iocage-env (as root), which runs your programs as root using the `python-sudo.sh` script.
 
 That should be it! Now things run inside PyCharm should be run as root when you select this last interpreter. If you get an error complaining that it can't set it up, that the SDK seems invalid, then check the path in your python-sudo.sh script, and verify that it actually runs without asking for a password - source the venv and test it!
 
