@@ -309,6 +309,8 @@ This is where things can get tricky, especially as upstream libraries change ove
 
 ### `libgit2` and `pygit2`
 
+***UPDATE:*** *As of revision [865a1bb](https://github.com/iocage/iocage/commit/865a1bb113b5b80c3bea109178025bc4bcd437ef) `setup.py` now specifies needing `pygit2==0.25.1`, so you don't need to manually install pygit2 as described here - you can just let PyCharm install it along with the other dependencies. I'll leave the instructions here anyway, in case version conflicts arise in the future.*
+
 At the time of this writing, the version of `libgit2` in the FreeBSD package repository (0.25.1) is older than the version that `pip` (or PyCharm) will install (0.26) (`setup.py` specifies needing `pygit2>=0.24.2`). To avoid the resulting conflict, we install `libgit2` from packages first, note its version number, then use `pip` to install the corresponding `pygit2` inside our venv.
 
 Do this with the iocage-env venv *deactivated*:
@@ -316,6 +318,8 @@ Do this with the iocage-env venv *deactivated*:
 ```
 sudo pkg install libgit2
 ```
+
+***The following manual installation of `pygit2` is no longer needed, as of revision [865a1bb](https://github.com/iocage/iocage/commit/865a1bb113b5b80c3bea109178025bc4bcd437ef)***
 
 Note the version that got installed - in my case, v0.25.1. So now let's source the iocage-env venv, and install v0.25.1 of `pygit2`:
 
