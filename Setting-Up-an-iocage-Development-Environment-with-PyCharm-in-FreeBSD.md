@@ -309,7 +309,7 @@ This is where things can get tricky, especially as upstream libraries change ove
 
 ### `libgit2` and `pygit2`
 
-At the time of this writing, the version of `libgit2` in the FreeBSD package repository (0.25.1) is older than the version that `pip` (or PyCharm) will install (0.26). To avoid the resulting conflict, we install `libgit2` from packages first, note its version number, then use `pip` to install the corresponding `pygit2` inside our venv.
+At the time of this writing, the version of `libgit2` in the FreeBSD package repository (0.25.1) is older than the version that `pip` (or PyCharm) will install (0.26) (`setup.py` specifies needing `pygit2>=0.24.2`). To avoid the resulting conflict, we install `libgit2` from packages first, note its version number, then use `pip` to install the corresponding `pygit2` inside our venv.
 
 Do this with the iocage-env venv *deactivated*:
 
@@ -324,7 +324,7 @@ source ~/iocage-env/bin/activate.csh
 pip install pygit2=0.25.1
 ```
 
-This should work fine, as iocage simply requires `pygit2` at version 0.24 or greater.
+This should work fine, as iocage simply requires `pygit2` at version 0.24.2 or greater.
 
 ### `libzfs`
 
