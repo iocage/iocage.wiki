@@ -170,7 +170,7 @@ zpool create -O canmount=off -m none tank /dev/da1
 
 ## Set up local FreeBSD mirror FTP server
 
-***TODO: Add a local, lightweight web server to the mix, for the freebsd-update process***
+***In `iocage` version later than version 0.9.10 RC, support for FTP downloading has been removed. This section needs to be re-written to show how to set up a local FreeBSD mirror web server instead.***
 
 To save massive amounts of time during testing, we should have access to an on-premises FreeBSD mirror FTP server. Let's just quickly create an anonymous FTP server inside our silly little VM.
 
